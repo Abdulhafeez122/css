@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+<!-- nav bar start -->
+ <nav class="navbar navbar-expand-lg bg-body-tertiary ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">E-COMMERCE</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Services</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Products
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">CLOTHES</a></li>
+            <li><a class="dropdown-item" href="#">ELECTRONICS</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#"> SPORTS</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Find</button>
+      </form>
+    </div>
+  </div>
+</nav>
+ <!-- nav bar end -->
+  
+ <!-- slider section start  -->
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" style="margin-top: 30px;">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://img.lazcdn.com/us/domino/8ce1eed8-d10c-4624-8f47-88d8ffbc0995_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://img.lazcdn.com/us/domino/b62cab26-96bb-4d8f-8bec-533f5e166024_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://img.lazcdn.com/us/domino/3e9e185b-74ea-40a0-9acb-93a3119dd5f0_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+  <!-- new slider -->
+
+  <!-- <div id="carouselExampleIndicators" class="carousel slide" style="margin-top: 30px;">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://img.lazcdn.com/us/domino/b6a12620-8346-4460-8323-4d5a1d14b014_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://img.lazcdn.com/us/domino/68d4275d-f0c7-4763-88e3-784814fa3c0a_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://img.lazcdn.com/us/domino/a66b2f3a-dc1a-4e58-94bc-8e2bb991dc5a_PK-1976-688.jpg_2200x2200q80.jpg_.avif" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+ slider section end  -->
+  <!-- Cards start -->
+   <div class="container text-center" style="margin-top: 50px;">
+    <h1> New arrivalas</h1>
+  <div class="row align-items-center">
+    
+    <div class="col">
+      <div class="card" style="width: 18rem;">
+  <img src="https://img.drz.lazcdn.com/static/pk/p/8a24d432973379780ec2be3f46f4f8db.jpg_200x200q80.avif" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Laptop</h5>
+    <p class="card-text">HP laptop, Chromebook 11 G8 EE Education laptop, Intel Celeron Dual - Core N4020, 4GB DDR4 Ram, 32GB eMMC, 11.6-inch WLED HD Webcam, Play Store Chrome OS, Updates til 2029</p>
+    <a href="#" class="btn btn-primary"> Buy Now</a>
+  </div>
+</div>
+    </div>
+    <div class="col">
+      <div class="card" style="width: 18rem;">
+  <img src="https://img.drz.lazcdn.com/static/pk/p/bf2dd7ccafca2c40f876953a15c726d7.jpg_200x200q80.avif" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Iphone 15 pro</h5>
+    <br>
+    <p class="card-text">Apple iPhone 15 Pro - 6.1" Inch Display - Physical Sim & ESim - PTA Approved - 1 Year Official Warranty Mercantile</p> <br>
+    <a href="#" class="btn btn-primary"> Buy Now</a>
+  </div>
+</div>
+    </div>
+    <div class="col">
+      <div class="card" style="width: 18rem;">
+  <img src="https://img.drz.lazcdn.com/static/pk/p/21b64e2e8a06a269085062893aca2e3e.jpg_200x200q80.avif" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Audionic Airpods</h5>
+    <p class="card-text">Audioni Trance Airbud 850 Hexa Mic with ANC & ENC Wireless Earbuds, Gaming mode Low Latency TWS Earbud With Upto 50 Hours Playtime, IPX5 Water Proof Wireless Earphones With Voice Assistance Bluetooth Ear buds And Headphones</p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+</div>
+    </div>
+  </div>
+</div>
+  <!-- Cards end -->
+   
+   <div class="container text-center" style="margin-top: 50px;">
+    <h1> Sports Items</h1>
+  <div class="row align-items-start">
+    <div class="col">
+    <div class="card" style="width: 18rem;">
+  <img src="https://img.drz.lazcdn.com/static/pk/p/3d8ee2459bc4f9481706ea97af953160.jpg_200x200q80.avif" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"> Sports Watch</h5> <br>
+    <p class="card-text">Multifunctional LED Display Sport Watch for Men New Fashion Waterproof Watch for Boys Premium Quality Durable Watch for Gents</p> <br>
+    <a href="#" class="btn btn-primary"> Buy Now</a>
+  </div>
+</div>
+    </div>
+    <div class="col">
+      <div class="card" style="width: 18rem;">
+  <img src="https://img.drz.lazcdn.com/g/kf/S7cb6fc5097c94a55af4c9e82976e2e26M.jpg_200x200q80.avif" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Shoes</h5>
+    <p class="card-text">Premium Quality Q7 shoes For Cricket / Best Quality / Top Quality / Breathable and Comfy / Walking / Sports / Totally GARANTED / Next Level / Order Now....</p>
+    <a href="#" class="btn btn-primary"> bUY Now</a>
+  </div>
+</div>
+    </div>
+    <div class="col">
+      <div class="card" style="width: 18rem;">
+  <img src="https://img.drz.lazcdn.com/static/pk/p/5bc405f81843fc504e47757e7e188dd4.jpg_200x200q80.avif" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Sports Water bottle</h5><br>
+
+    <p class="card-text">Spider Protein Shaker Bottles 3 in 1 with two storage Cups and Compartment</p> <br>
+    <br>
+    <a href="#" class="btn btn-primary"> Buy Now</a>
+  </div>
+</div>
+    </div>
+  </div>
+</div>
+ <!-- fppter section start  -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">Kids</a></li>
+          <li><a href="#">New Arrivals</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#">Help & FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Track Order</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>About Us</h4>
+        <ul>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#">🌐</a>
+          <a href="#">📘</a>
+          <a href="#">🐦</a>
+          <a href="#">📸</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright">
+      © 2025 YourShop. All rights reserved.
+    </div>
+  </footer>
+
+ <!-- fppter section end  -->
+
+</body>
+</html>

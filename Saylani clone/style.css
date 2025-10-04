@@ -1,0 +1,379 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.nav_bar {
+    height: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.nav_logo {
+    height: 50px;
+    display: flex;
+    margin-right: 600px;
+    border: 2px solid black;
+
+}
+
+.nav_section {
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav_section ul {
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    list-style-type: none;
+    gap: 20px;
+}
+
+.nav_section button {
+    height: 30px;
+    width: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    list-style-type: none;
+    gap: 22px;
+    border-radius: 5px;
+    color: #ffffff;
+    background-color: #3b82f6;
+}
+
+.nav_section button:hover {
+    background-color: rgb(55, 233, 55);
+}
+
+.donor {
+    margin-top: 20px;
+    margin-left: 87%;
+    height: 50px;
+    width: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 15px;
+
+}
+
+.donor i {
+    font-size: 20px;
+}
+
+.image1 {
+    background-image: url("images/imgi_22_donate-child-bg.webp");
+
+    opacity: 0.9;
+}
+
+.image {
+
+    width: 90%;
+    height: 600px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5%;
+    margin-right: 5%;
+    gap: 100px;
+    flex-wrap: wrap;
+
+}
+
+.para {
+    color: black;
+    width: 35%;
+
+}
+
+.donation_type {
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+    width: 50%;
+    height: 500px;
+    padding-left: 50px;
+    font-size: 1rem;
+
+}
+
+.donation_type P {
+    font-size: 14px;
+    width: 300px;
+font-size: 1.5rem;
+    color: #0D6DB7;
+    padding-top: 20px;
+
+}
+
+.donation_type h2 {
+    font-size: 1.9rem;
+    text-align: center;
+    color: #8DC63F;
+    /* font: 20PX popins bold; */
+    padding: 10px;
+    width:100%;
+    margin-left: 30px;
+    text-transform: capitalize;
+
+}
+
+/* .donation_type label{
+    display: flex;
+     color: #0D6DB7;
+     font: 14px poppins-regular;
+    width: 80%;
+
+
+} */
+ .radio {
+    margin-top: 10px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    font-size: 1rem;
+    text-transform: capitalize;
+    
+ }
+ .r1{
+    font-size: 1.3rem;
+
+ }
+
+.donation_type input {
+    font-size: 1rem;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+
+
+}
+.amount1{
+    display: flex;
+    margin-top: 10px;
+    height: 50px;
+    width: 100%;
+    margin-left: 20px;
+}
+
+.amount1 input {
+    width: 79%;
+    border:1px solid rgb(14, 241, 14);
+    padding-left: 10px;
+    font-size: 1.1rem;
+    border-radius: 10px 0px 0px 10px;
+
+    
+
+}
+.rs{
+    
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    height: 50px;
+    width: 40px;
+    border:1px solid rgb(14, 241, 14);
+    background-color: black;
+    color: white;
+    padding-top: 10px;
+    border-radius: 0px 10px 10px 0px;
+
+}
+.amount1 input:hover{
+    border: 1px solid #0D6DB7;
+}
+.button{
+    margin-top: 10px;
+    padding-top: 10px;
+    height: 50px;
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+
+    
+}
+.button button{
+    font-size: 1rem;
+width: 170px;
+height: 40px;
+margin-bottom: 5px;
+border: 1px solid #0D6DB7;
+border-radius: 5px;
+cursor: pointer;
+
+}
+.button button:hover{
+
+    background-color: rgb(14, 179, 14);
+    color: white;
+    
+}
+.donate_now{
+    font-size: 1rem;
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+
+}
+.donate_now button{
+    height: 40px;
+    font-size: 1rem;
+
+    width: 150px;
+    background-color: #1e4dcc;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+ .donate_now button:hover{
+
+    background-color: rgb(14, 179, 14);
+    transform: scale(1.1);
+}
+
+/* guide line  */
+.guideline{
+    background-image: url("images/imgi_23_guide_back.3a5127e910c15a49f875.png");
+    height: 300px;
+    width: 100%;
+    margin-top: 30px;
+    background-color: #8DC63F;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.guideline h1{
+    color: white;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+.guideline input{
+    margin-top: 10px;
+    width: 500px;
+    height: 50px;
+    padding-left: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    outline: none;
+}
+.guideline button{
+     margin-top: 10px;
+    width: 500px;
+    height: 50px;
+    padding-left: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid #0D6DB7;
+    cursor: pointer;
+    font-size: 1.1rem;
+
+}
+.guideline input:focus{
+    outline: none;
+}
+.guideline button:focus{
+    outline: none;
+}
+/* footer */
+.footer{
+    background-image: url(images/upcoming_background.a669f19ea2aee3c7e10f.png);
+    height: 450px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.829);
+    
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+
+}
+.images_logo{
+    height:228;
+    width: 285.98;
+
+}
+.images_logo img{
+    margin:  5px;
+    height: 77.8px;
+    width: 285.98px;
+
+}
+.img-logo{
+
+}
+.logos img{
+    margin: 16px 0px 0px;
+    margin-left: 10px;
+    height: 40px;
+    width: 40px;
+    /* background-color: white; */
+}
+.protect{
+    margin-top: 20px;
+    margin-left: 10px;
+    height: 21px;
+    width: 124px;
+}
+.appstore{
+margin-top: 20px;
+    margin-left: 10px;
+    height: 42.47;
+    width: 148.01;
+}
+.googlepaly{
+    margin-top: 20px;
+    margin-left: 10px;
+    height: 43.96px;
+    width: 148.35px;
+}
+.about{
+    color: #ffffff;
+    height: 305.8px;
+    width: 154.98px;
+    text-decoration: none;
+    list-style-type: none;
+    font-size: 14px;
+}
+.about h4{
+    font-size: 30px;
+}
+.explore{
+    color:  #ffffff;
+    width: 154.98px;
+    height: 305.98px;
+}
+.explore h4{
+    font-size: 30px;
+}
+.explore p{
+    font-size: 25px;
+}
+.contact{
+    color:  #ffffff;
+    width: 309.98px;
+    height: 305.98px;
+}
+.contact h4{
+    font-size: 30px;
+}
